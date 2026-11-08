@@ -1,4 +1,4 @@
-# Smart Cane Companion
+# Wearable Navigation System for Visually Impaired People
 
 An AI-powered, fully offline wearable navigation aid for visually impaired users. It fuses real-time object detection with head-level ultrasonic proximity sensing, and delivers feedback through spatial audio beeps and voice alerts — hands-free, low-latency, and running entirely on edge hardware with no cloud dependency.
 
